@@ -32,5 +32,7 @@ class TemperatureConverterTest {
         assertFalse(temperatureConverter.isExtremeTemperature(-40));
         assertFalse(temperatureConverter.isExtremeTemperature(50));
         assertFalse(temperatureConverter.isExtremeTemperature(0));
+        assertTrue(temperatureConverter.isExtremeTemperature(-41));
+        assertTrue(temperatureConverter.isExtremeTemperature(55));
     }
 }
