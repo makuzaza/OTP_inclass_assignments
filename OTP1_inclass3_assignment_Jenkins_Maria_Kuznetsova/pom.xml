@@ -3,11 +3,11 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>org.example</groupId>
-  <artifactId>OTP1_inclass2_assignment_JaCoCo_Maria_Kuznetsova</artifactId>
+  <artifactId>OTP1_inclass3_assignment_Jenkins_Maria_Kuznetsova</artifactId>
   <version>1.0-SNAPSHOT</version>
   <packaging>jar</packaging>
 
-  <name>OTP1_inclass2_assignment_JaCoCo_Maria_Kuznetsova</name>
+  <name>OTP1_inclass3_assignment_Jenkins_Maria_Kuznetsova</name>
   <url>http://maven.apache.org</url>
 
   <properties>
