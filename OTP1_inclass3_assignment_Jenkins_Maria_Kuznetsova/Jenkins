@@ -3,22 +3,28 @@ pipeline {
     stages {
         stage('Build') {
             steps {
-                bat 'mvn clean install' // sh for linux and ios
+                dir('OTP1_inclass3_assignment_Jenkins_Maria_Kuznetsova') {
+                    bat 'mvn clean install'
+                }
             }
         }
         stage('Test') {
             steps {
-                bat 'mvn test'
+                dir('OTP1_inclass3_assignment_Jenkins_Maria_Kuznetsova') {
+                    bat 'mvn test'
+                }
             }
         }
         stage('Code Coverage') {
             steps {
-                bat 'mvn jacoco:report'
+                dir('OTP1_inclass3_assignment_Jenkins_Maria_Kuznetsova') {
+                    bat 'mvn jacoco:report'
+                }
             }
         }
         stage('Publish Test Results') {
             steps {
-                junit '**/target/surefire-reports/*.xml'
+                junit 'OTP1_inclass3_assignment_Jenkins_Maria_Kuznetsova/target/surefire-reports/*.xml'
             }
         }
         stage('Publish Coverage Report') {
