@@ -10,7 +10,7 @@
       stages {
           stage('Checkout') {
               steps {
-                  git 'https://github.com/makuzaza/OTP1_inclass_assignments.git'
+                  git branch: 'main', url: 'https://github.com/makuzaza/OTP1_inclass_assignments.git'
               }
           }
           stage('Build') {
