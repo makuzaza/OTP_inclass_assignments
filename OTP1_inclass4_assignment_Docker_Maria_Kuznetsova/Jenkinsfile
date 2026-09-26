@@ -1,0 +1,65 @@
+ pipeline {
+      agent any
+
+      environment {
+          PATH = "C:\\Program Files\\Docker\\Docker\\resources\\bin;${env.PATH}"
+          DOCKERHUB_CREDENTIALS_ID = 'Docker_Hub'
+          DOCKERHUB_REPO = 'makuza/temperature-converter'
+          DOCKER_IMAGE_TAG = 'latest'
+      }
+      stages {
+          stage('Checkout') {
+              steps {
+                  git 'https://github.com/makuzaza/OTP1_inclass_assignments.git'
+              }
+          }
+          stage('Build') {
+              steps {
+                  dir('OTP1_inclass4_assignment_Docker_Maria_Kuznetsova') {
+                      bat 'mvn clean install'
+                  }
+              }
+          }
+          stage('Test') {
+              steps {
+                  dir('OTP1_inclass4_assignment_Docker_Maria_Kuznetsova') {
+                      bat 'mvn test'
+                  }
+              }
+          }
+          stage('Code Coverage') {
+              steps {
+                  dir('OTP1_inclass4_assignment_Docker_Maria_Kuznetsova') {
+                      bat 'mvn jacoco:report'
+                  }
+              }
+          }
+          stage('Publish Test Results') {
+              steps {
+                  junit 'OTP1_inclass4_assignment_Docker_Maria_Kuznetsova/target/surefire-reports/*.xml'
+              }
+          }
+          stage('Publish Coverage Report') {
+              steps {
+                  jacoco()
+              }
+          }
+          stage('Build Docker Image') {
+              steps {
+                  script {
+                      docker.build("${DOCKERHUB_REPO}:${DOCKER_IMAGE_TAG}",
+                                   "OTP1_inclass4_assignment_Docker_Maria_Kuznetsova")
+                  }
+              }
+          }
+          stage('Push Docker Image to Docker Hub') {
+              steps {
+                  script {
+                      docker.withRegistry('https://index.docker.io/v1/', DOCKERHUB_CREDENTIALS_ID) {
+                          docker.image("${DOCKERHUB_REPO}:${DOCKER_IMAGE_TAG}").push()
+                      }
+                  }
+              }
+          }
+      }
+  }
