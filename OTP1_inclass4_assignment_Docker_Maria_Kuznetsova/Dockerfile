@@ -3,4 +3,4 @@ WORKDIR /app
 COPY pom.xml .
 COPY . /app
 RUN mvn package
-CMD ["java", "-jar", "target/OTP1_inclass3_assignment_Jenkins_Maria_Kuznetsova-1.0-SNAPSHOT.jar"]
+CMD ["java", "-jar", "target/OTP1_inclass4_assignment_Docker_Maria_Kuznetsova-1.0-SNAPSHOT.jar"]
