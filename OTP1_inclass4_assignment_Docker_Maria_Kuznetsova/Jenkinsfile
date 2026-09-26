@@ -2,7 +2,7 @@
       agent any
 
       environment {
-          PATH = "C:\\Program Files\\Docker\\Docker\\resources\\bin;${env.PATH}"
+          PATH = "C:\\Users\\makuz\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;${env.PATH}"
           DOCKERHUB_CREDENTIALS_ID = 'Docker_Hub'
           DOCKERHUB_REPO = 'makuza/temperature-converter'
           DOCKER_IMAGE_TAG = 'latest'

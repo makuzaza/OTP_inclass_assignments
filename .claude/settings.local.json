@@ -4,7 +4,9 @@
       "Bash(sc query *)",
       "Bash(net start *)",
       "Bash(gh api *)",
-      "WebFetch(domain:raw.githubusercontent.com)"
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(where docker *)",
+      "Bash(Get-Process \"Docker Desktop\")"
     ]
   }
 }
