@@ -42,7 +42,7 @@ pipeline {
         }
         stage('Publish Coverage Report') {
             steps {
-                jacoco()
+                jacoco(exclusionPattern: '**/Main.class,**/Launcher.class')
             }
         }
         stage('Build Docker Image') {
