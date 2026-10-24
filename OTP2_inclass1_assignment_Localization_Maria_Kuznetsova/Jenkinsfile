@@ -16,28 +16,28 @@ pipeline {
         }
         stage('Build') {
             steps {
-                dir('OTP2_inclass1_assignment_inclass1_Localization_Maria_Kuznetsova') {
+                dir('OTP2_inclass1_assignment_Localization_Maria_Kuznetsova') {
                     bat 'mvn clean install -DskipTests'
                 }
             }
         }
         stage('Test') {
             steps {
-                dir('OTP2_inclass1_assignment_inclass1_Localization_Maria_Kuznetsova') {
+                dir('OTP2_inclass1_assignment_Localization_Maria_Kuznetsova') {
                     bat 'mvn test'
                 }
             }
         }
         stage('Code Coverage') {
             steps {
-                dir('OTP2_inclass1_assignment_inclass1_Localization_Maria_Kuznetsova') {
+                dir('OTP2_inclass1_assignment_Localization_Maria_Kuznetsova') {
                     bat 'mvn jacoco:report'
                 }
             }
         }
         stage('Publish Test Results') {
             steps {
-                junit 'OTP2_inclass1_assignment_inclass1_Localization_Maria_Kuznetsova/target/surefire-reports/*.xml'
+                junit 'OTP2_inclass1_assignment_Localization_Maria_Kuznetsova/target/surefire-reports/*.xml'
             }
         }
         stage('Publish Coverage Report') {
@@ -49,7 +49,7 @@ pipeline {
             steps {
                 script {
                     docker.build("${DOCKERHUB_REPO}:${DOCKER_IMAGE_TAG}",
-                                 "OTP2_inclass1_assignment_inclass1_Localization_Maria_Kuznetsova")
+                                 "OTP2_inclass1_assignment_Localization_Maria_Kuznetsova")
                 }
             }
         }
