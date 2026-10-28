@@ -4,6 +4,11 @@ WORKDIR /app
 
 RUN apt-get update && apt-get install -y \
     libx11-6 libxext6 libxrender1 libxtst6 libxi6 libgtk-3-0 mesa-utils wget unzip \
+    fonts-noto-cjk fonts-noto-cjk-extra fonts-noto fonts-noto-extra fontconfig \
+    && fc-cache -fv \
+    && mkdir -p ${JAVA_HOME}/lib/fonts \
+    && find /usr/share/fonts -name "Noto*CJK*" -exec cp {} ${JAVA_HOME}/lib/fonts/ \; \
+    && find /usr/share/fonts -name "NotoSans-*" -exec cp {} ${JAVA_HOME}/lib/fonts/ \; \
     && rm -rf /var/lib/apt/lists/*
 
 RUN mkdir -p /javafx-sdk \
