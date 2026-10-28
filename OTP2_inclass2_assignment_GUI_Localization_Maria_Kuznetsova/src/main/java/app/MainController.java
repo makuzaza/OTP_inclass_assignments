@@ -7,6 +7,7 @@ import javafx.geometry.NodeOrientation;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.scene.layout.VBox;
+import javafx.scene.text.Font;
 
 import java.net.URL;
 import java.util.List;
@@ -36,8 +37,11 @@ public class MainController implements Initializable {
     @FXML private TableColumn<TempRecord, String> colTime;
 
     private ResourceBundle bundle;
+    private Font japaneseFont;
 
     private static final String BUNDLE_NAME = "app.MessagesBundle";
+    private static final String JAPANESE_FONT_PATH =
+        "file:///opt/java/openjdk/lib/fonts/NotoSansJP.otf";
 
     private static final String[][] LANGUAGES = {
         {"English",  "en", "US"},
@@ -61,6 +65,8 @@ public class MainController implements Initializable {
         colResult.setCellValueFactory(new PropertyValueFactory<>("outputValue"));
         colTime.setCellValueFactory(new PropertyValueFactory<>("createdAt"));
 
+        japaneseFont = Font.loadFont(JAPANESE_FONT_PATH, 13);
+
         loadUnits();
         refreshTable();
         applyBundle();
@@ -80,11 +86,14 @@ public class MainController implements Initializable {
         }
 
         boolean isArabic = "Arabic".equals(selected);
+        boolean isJapanese = "Japanese".equals(selected);
+
         rootVBox.setNodeOrientation(
             isArabic ? NodeOrientation.RIGHT_TO_LEFT : NodeOrientation.LEFT_TO_RIGHT
         );
 
         applyBundle();
+        applyFont(isJapanese && japaneseFont != null ? japaneseFont : Font.getDefault());
     }
 
     @FXML
@@ -120,6 +129,16 @@ public class MainController implements Initializable {
         colUnit.setText(bundle.getString("col.unit"));
         colResult.setText(bundle.getString("col.result"));
         colTime.setText(bundle.getString("col.time"));
+    }
+
+    private void applyFont(Font font) {
+        lblLanguage.setFont(font);
+        lblTitle.setFont(font);
+        lblTemperature.setFont(font);
+        lblUnit.setFont(font);
+        btnConvert.setFont(font);
+        lblSaved.setFont(font);
+        resultLabel.setFont(font);
     }
 
     private void loadUnits() {
