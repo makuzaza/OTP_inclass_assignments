@@ -11,6 +11,9 @@ RUN apt-get update && apt-get install -y \
        -exec cp {} ${JAVA_HOME}/lib/fonts/ \; \
     && rm -rf /var/lib/apt/lists/*
 
+RUN wget -q -O /opt/java/openjdk/lib/fonts/NotoSansJP.otf \
+    "https://github.com/notofonts/noto-cjk/raw/main/Sans/SubsetOTF/JP/NotoSansJP-Regular.otf"
+
 RUN mkdir -p /javafx-sdk \
     && wget -O javafx.zip https://download2.gluonhq.com/openjfx/21/openjfx-21_linux-x64_bin-sdk.zip \
     && unzip javafx.zip -d /javafx-sdk \
