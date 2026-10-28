@@ -93,7 +93,7 @@ public class MainController implements Initializable {
         );
 
         applyBundle();
-        applyFont(isJapanese && japaneseFont != null ? japaneseFont : Font.getDefault());
+        applyFont(isJapanese);
     }
 
     @FXML
@@ -131,14 +131,25 @@ public class MainController implements Initializable {
         colTime.setText(bundle.getString("col.time"));
     }
 
-    private void applyFont(Font font) {
+    private void applyFont(boolean isJapanese) {
+        Font font = (isJapanese && japaneseFont != null) ? japaneseFont : Font.getDefault();
+        String fam = isJapanese ? String.format("-fx-font-family: '%s';", font.getFamily()) : "";
+
         lblLanguage.setFont(font);
-        lblTitle.setFont(font);
         lblTemperature.setFont(font);
         lblUnit.setFont(font);
         btnConvert.setFont(font);
-        lblSaved.setFont(font);
         resultLabel.setFont(font);
+
+        // Bold labels have inline CSS — must use setStyle to override font family
+        lblTitle.setStyle("-fx-font-size: 16; -fx-font-weight: bold; " + fam);
+        lblSaved.setStyle("-fx-font-weight: bold; " + fam);
+
+        // Table column headers need CSS via setStyle on the column
+        colInput.setStyle(fam);
+        colUnit.setStyle(fam);
+        colResult.setStyle(fam);
+        colTime.setStyle(fam);
     }
 
     private void loadUnits() {

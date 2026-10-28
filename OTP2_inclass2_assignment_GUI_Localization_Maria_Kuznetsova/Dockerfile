@@ -4,14 +4,13 @@ WORKDIR /app
 
 RUN apt-get update && apt-get install -y \
     libx11-6 libxext6 libxrender1 libxtst6 libxi6 libgtk-3-0 mesa-utils wget unzip \
-    fonts-noto-cjk fonts-noto-cjk-extra fonts-noto fonts-noto-extra fontconfig \
-    && fc-cache -fv \
+    fonts-noto \
     && mkdir -p ${JAVA_HOME}/lib/fonts \
-    && find /usr/share/fonts -type f \( -name "*.otf" -o -name "*.ttf" -o -name "*.ttc" \) \
+    && find /usr/share/fonts -type f \( -name "*.ttf" -o -name "*.otf" \) \
        -exec cp {} ${JAVA_HOME}/lib/fonts/ \; \
     && rm -rf /var/lib/apt/lists/*
 
-RUN wget -q -O /opt/java/openjdk/lib/fonts/NotoSansJP.otf \
+RUN wget -q -O ${JAVA_HOME}/lib/fonts/NotoSansJP.otf \
     "https://github.com/notofonts/noto-cjk/raw/main/Sans/SubsetOTF/JP/NotoSansJP-Regular.otf"
 
 RUN mkdir -p /javafx-sdk \
@@ -28,6 +27,5 @@ CMD ["java", \
      "--module-path", "/javafx-sdk/lib", \
      "--add-modules", "javafx.controls,javafx.fxml", \
      "-Dprism.order=sw", \
-     "-Dprism.fontdir=/usr/share/fonts", \
      "-Ddb.host=host.docker.internal", \
      "-jar", "app.jar"]
