@@ -27,6 +27,7 @@ public class MainController implements Initializable {
     @FXML private Label lblUnit;
     @FXML private ComboBox<TemperatureUnit> unitComboBox;
     @FXML private Button btnConvert;
+    @FXML private Label lblDescription;
     @FXML private Label resultLabel;
     @FXML private Label lblSaved;
 
@@ -100,6 +101,12 @@ public class MainController implements Initializable {
     }
 
     @FXML
+    private void onUnitChange() {
+        TemperatureUnit unit = unitComboBox.getValue();
+        if (unit != null) lblDescription.setText(unit.getDescription());
+    }
+
+    @FXML
     private void handleConvert() {
         try {
             double input = Double.parseDouble(inputField.getText().trim());
@@ -143,6 +150,7 @@ public class MainController implements Initializable {
         lblUnit.setFont(font);
         btnConvert.setFont(font);
         resultLabel.setFont(font);
+        lblDescription.setFont(font);
 
         lblTitle.setStyle("-fx-font-size: 16; -fx-font-weight: bold; " + fam);
         lblSaved.setStyle("-fx-font-weight: bold; " + fam);
@@ -156,7 +164,10 @@ public class MainController implements Initializable {
     private void loadUnits() {
         List<TemperatureUnit> units = new TemperatureUnitDAO().getAllUnits(currentLang);
         unitComboBox.setItems(FXCollections.observableArrayList(units));
-        if (!units.isEmpty()) unitComboBox.setValue(units.get(0));
+        if (!units.isEmpty()) {
+            unitComboBox.setValue(units.get(0));
+            lblDescription.setText(units.get(0).getDescription());
+        }
     }
 
     private void refreshTable() {

@@ -78,6 +78,7 @@
           <excludes>
             <exclude>app/Main.class</exclude>
             <exclude>app/Launcher.class</exclude>
+            <exclude>app/MainController.class</exclude>
           </excludes>
         </configuration>
       </plugin>

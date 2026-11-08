@@ -27,4 +27,5 @@ CMD ["java", \
      "--module-path", "/javafx-sdk/lib", \
      "--add-modules", "javafx.controls,javafx.fxml", \
      "-Dprism.order=sw", \
+     "-Ddb.host=host.docker.internal", \
      "-jar", "app.jar"]

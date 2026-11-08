@@ -41,8 +41,11 @@
     <!-- Unit selector -->
     <HBox fx:id="hboxUnit" spacing="10">
         <Label fx:id="lblUnit" text="Unit"/>
-        <ComboBox fx:id="unitComboBox"/>
+        <ComboBox fx:id="unitComboBox" onAction="#onUnitChange"/>
     </HBox>
+
+    <!-- Unit description from DB -->
+    <Label fx:id="lblDescription" style="-fx-font-style: italic; -fx-text-fill: #555555;"/>
 
     <!-- Convert button -->
     <Button fx:id="btnConvert" text="Convert" onAction="#handleConvert"/>
