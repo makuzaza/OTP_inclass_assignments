@@ -11,7 +11,7 @@ The translation table pattern avoids duplicating non-text data across rows or co
 
 ## Docker Hub Image
 
-[https://hub.docker.com/r/makuza/temperature-converter-gui-localization](https://hub.docker.com/r/makuza/temperature-converter-gui-localization)
+[https://hub.docker.com/r/makuza/temperature-converter-db-localization](https://hub.docker.com/r/makuza/temperature-converter-db-localization)
 
 ## Code Coverage Report
 

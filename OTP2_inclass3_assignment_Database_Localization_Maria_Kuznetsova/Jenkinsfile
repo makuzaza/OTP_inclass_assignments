@@ -4,7 +4,7 @@ pipeline {
     environment {
         PATH = "C:\\Users\\makuz\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin;${env.PATH}"
         DOCKERHUB_CREDENTIALS_ID = 'Docker_Hub'
-        DOCKERHUB_REPO = 'makuza/temperature-converter-gui-localization'
+        DOCKERHUB_REPO = 'makuza/temperature-converter-db-localization'
         DOCKER_IMAGE_TAG = 'latest'
         PROJECT_DIR = 'OTP2_inclass3_assignment_Database_Localization_Maria_Kuznetsova'
     }
