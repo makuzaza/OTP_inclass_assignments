@@ -150,11 +150,12 @@ public class MainController implements Initializable {
         lblUnit.setFont(font);
         btnConvert.setFont(font);
         resultLabel.setFont(font);
-        lblDescription.setFont(font);
 
         lblTitle.setStyle("-fx-font-size: 16; -fx-font-weight: bold; " + fam);
         lblSaved.setStyle("-fx-font-weight: bold; " + fam);
+        lblDescription.setStyle("-fx-font-style: italic; -fx-text-fill: #555555; " + fam);
 
+        unitComboBox.setStyle(fam);
         colInput.setStyle(fam);
         colUnit.setStyle(fam);
         colResult.setStyle(fam);
