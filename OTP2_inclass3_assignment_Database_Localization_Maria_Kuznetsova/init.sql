@@ -15,6 +15,8 @@ CREATE TABLE IF NOT EXISTS unit_translation (
     FOREIGN KEY (unit_id) REFERENCES temperature_unit(id)
 ) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 
+ALTER TABLE temp_record ADD COLUMN IF NOT EXISTS language VARCHAR(5) NOT NULL DEFAULT 'en';
+
 CREATE TABLE IF NOT EXISTS temp_record (
     id           INT AUTO_INCREMENT PRIMARY KEY,
     input_value  DOUBLE      NOT NULL,

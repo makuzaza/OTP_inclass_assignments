@@ -144,11 +144,9 @@ public class MainController implements Initializable {
         btnConvert.setFont(font);
         resultLabel.setFont(font);
 
-        // Bold labels have inline CSS — must use setStyle to override font family
         lblTitle.setStyle("-fx-font-size: 16; -fx-font-weight: bold; " + fam);
         lblSaved.setStyle("-fx-font-weight: bold; " + fam);
 
-        // Table column headers need CSS via setStyle on the column
         colInput.setStyle(fam);
         colUnit.setStyle(fam);
         colResult.setStyle(fam);
