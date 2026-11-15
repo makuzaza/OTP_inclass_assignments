@@ -1,0 +1,6 @@
+projectKey=sonarqube-maria
+serverUrl=http://localhost:9000
+serverVersion=26.11.0.134175
+dashboardUrl=http://localhost:9000/dashboard?id=sonarqube-maria
+ceTaskId=8699f18f-362c-4161-8cf0-9628eef5c625
+ceTaskUrl=http://localhost:9000/api/ce/task?id=8699f18f-362c-4161-8cf0-9628eef5c625
