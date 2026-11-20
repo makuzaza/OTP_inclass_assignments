@@ -7,6 +7,9 @@ import java.util.Map;
 
 public class LocalizationService {
 
+    private static final java.util.logging.Logger LOGGER =
+            java.util.logging.Logger.getLogger(LocalizationService.class.getName());
+
     private static final String DB_NAME = "bmi_localization";
     private static final String DB_USER = "root";
     private static final String DB_PASSWORD = "Test12";
@@ -45,8 +48,7 @@ public class LocalizationService {
             }
             System.out.println("✅ Loaded localization strings for language: " + lang + " from " + dbUrl);
         } catch (SQLException e) {
-            System.err.println("❌ Database connection failed: " + dbUrl);
-            e.printStackTrace();
+            LOGGER.severe("Database connection failed: " + dbUrl + " Error: " + e.getMessage());
         }
 
         return strings;

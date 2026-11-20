@@ -7,6 +7,9 @@ import java.sql.SQLException;
 
 public class BMIResultService {
 
+    private static final java.util.logging.Logger LOGGER =
+            java.util.logging.Logger.getLogger(BMIResultService.class.getName());
+
     // Environment variables with Docker-friendly defaults
     private static final String DB_HOST =
             System.getenv().getOrDefault("DB_HOST", "db");
@@ -32,8 +35,7 @@ public class BMIResultService {
             // Ensure MySQL driver loads properly
             Class.forName("com.mysql.cj.jdbc.Driver");
         } catch (ClassNotFoundException e) {
-            System.err.println("❌ MySQL JDBC Driver not found.");
-            e.printStackTrace();
+            LOGGER.severe("MySQL JDBC Driver not found: " + e.getMessage());
         }
     }
 
@@ -56,10 +58,7 @@ public class BMIResultService {
             System.out.println("✅ BMI result saved successfully.");
 
         } catch (SQLException e) {
-            System.err.println("❌ Database connection failed.");
-            System.err.println("URL: " + DB_URL);
-            System.err.println("User: " + DB_USER);
-            e.printStackTrace();
+            LOGGER.severe("Database connection failed. URL: " + DB_URL + " User: " + DB_USER + " Error: " + e.getMessage());
         }
     }
 }
