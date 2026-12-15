@@ -22,10 +22,10 @@ Each folder is a self-contained Maven project that builds on the previous one.
 10. [OTP2 Assignment 5 - RTL BMI Calculator + SonarQube Pipeline](#otp2-assignment-5---rtl-bmi-calculator--sonarqube-pipeline)
 
 **Reference**
-- [Technologies & Tools Used](#technologies--tools-used)
-- [Design Approach & Implementation Method](#design-approach--implementation-method)
-- [Testing & Quality Assurance](#testing--quality-assurance)
-- [How to Run](#how-to-run)
+- [Technologies & Tools Used](#2-technologies--tools-used)
+- [Design Approach & Implementation Method](#3-design-approach--implementation-method)
+- [Testing & Quality Assurance](#4-testing--quality-assurance)
+- [How to Run](#5-how-to-run)
 
 ---
 
@@ -36,7 +36,7 @@ Each folder is a self-contained Maven project that builds on the previous one.
 ### OTP1 Assignments
 
 ### Assignment 1 - JUnit Testing
-**Folder:** `OTP1_inclass1_assignment_JUnit_Maria_Kuznetsova`
+**Folder:** [OTP1_inclass1_assignment_JUnit_Maria_Kuznetsova](./OTP1_inclass1_assignment_JUnit_Maria_Kuznetsova)
 
 Create a `TemperatureConverter` class and verify it with JUnit 5 unit tests.
 
@@ -49,7 +49,7 @@ Key deliverables:
 ---
 
 ### Assignment 2 - JaCoCo Code Coverage
-**Folder:** `OTP1_inclass2_assignment_JaCoCo_Maria_Kuznetsova`
+**Folder:** [OTP1_inclass2_assignment_JaCoCo_Maria_Kuznetsova](./OTP1_inclass2_assignment_JaCoCo_Maria_Kuznetsova)
 
 Extend Assignment 1 by integrating the JaCoCo Maven plugin and generating an HTML coverage report.
 
@@ -60,7 +60,7 @@ Key deliverables:
 ---
 
 ### Assignment 3 - Jenkins + Kelvin Conversion
-**Folder:** `OTP1_inclass3_assignment_Jenkins_Maria_Kuznetsova`
+**Folder:** [OTP1_inclass3_assignment_Jenkins_Maria_Kuznetsova](./OTP1_inclass3_assignment_Jenkins_Maria_Kuznetsova)
 
 Extend Assignment 2 with a new conversion function and connect the project to Jenkins.
 
@@ -73,7 +73,7 @@ Key deliverables:
 ---
 
 ### Assignment 4 - Jenkins Pipeline + Docker Hub
-**Folder:** `OTP1_inclass4_assignment_Docker_Maria_Kuznetsova`
+**Folder:** [OTP1_inclass4_assignment_Docker_Maria_Kuznetsova](./OTP1_inclass4_assignment_Docker_Maria_Kuznetsova)
 
 Replace the Freestyle job with a declarative Jenkins pipeline and automate Docker image delivery.
 
@@ -85,7 +85,7 @@ Key deliverables:
 ---
 
 ### Assignment 5 - JavaFX GUI + MariaDB Database
-**Folder:** `OTP1_inclass5_assignment_JavaFX_DB_Maria_Kuznetsova`
+**Folder:** [OTP1_inclass5_assignment_JavaFX_DB_Maria_Kuznetsova](./OTP1_inclass5_assignment_JavaFX_DB_Maria_Kuznetsova)
 
 Convert the Temperature Converter into a JavaFX desktop application backed by a MariaDB database.
 
@@ -107,7 +107,7 @@ Key deliverables:
 ### OTP2 Assignments
 
 ### OTP2 Assignment 1 - Localization Console
-**Folder:** `OTP2_inclass1_assignment_Localization_Maria_Kuznetsova`  
+**Folder:** [OTP2_inclass1_assignment_Localization_Maria_Kuznetsova](./OTP2_inclass1_assignment_Localization_Maria_Kuznetsova)  
 **Sprint:** SEP2 / Sprint 1
 
 Extend the `TemperatureConverter` console app with internationalization (i18n): the user picks a language at startup and all output is displayed in that language using Java `ResourceBundle` properties files.
@@ -132,7 +132,7 @@ JaCoCo report: https://users.metropolia.fi/~marikuz/OTP2/jacoco/index.html
 ---
 
 ### OTP2 Assignment 2 - GUI Localization
-**Folder:** `OTP2_inclass2_assignment_GUI_Localization_Maria_Kuznetsova`  
+**Folder:** [OTP2_inclass2_assignment_GUI_Localization_Maria_Kuznetsova](./OTP2_inclass2_assignment_GUI_Localization_Maria_Kuznetsova)  
 **Sprint:** SEP2 / Sprint 5
 
 Convert the console Temperature Converter into a **JavaFX** application with full GUI localization. The user selects a language from a dropdown and the entire interface switches at runtime, including right-to-left layout for Arabic.
@@ -156,7 +156,7 @@ Key deliverables:
 ---
 
 ### OTP2 Assignment 3 - Database Localization
-**Folder:** `OTP2_inclass3_assignment_Database_Localization_Maria_Kuznetsova`  
+**Folder:** [OTP2_inclass3_assignment_Database_Localization_Maria_Kuznetsova](./OTP2_inclass3_assignment_Database_Localization_Maria_Kuznetsova)  
 **Sprint:** SEP2 / Sprint 5 (follow-up)
 
 Extend the GUI app so that unit names and descriptions shown in the UI are read from the **database** in the selected language rather than from `.properties` files. Static labels (buttons, titles) remain in ResourceBundle. Each language switch changes both layers simultaneously.
@@ -179,7 +179,7 @@ Key deliverables:
 ---
 
 ### OTP2 Assignment 4 - SonarQube Setup
-**Folder:** `OTP2_inclass4_assignment_SonarQube_Maria_Kuznetsova`  
+**Folder:** [OTP2_inclass4_assignment_SonarQube_Maria_Kuznetsova](./OTP2_inclass4_assignment_SonarQube_Maria_Kuznetsova)  
 **Sprint:** SEP2 / Week 4
 
 Install SonarQube and SonarScanner locally, connect them to IntelliJ IDEA, and run a first static code analysis on a small Maven project.
@@ -199,7 +199,7 @@ Key deliverables:
 ---
 
 ### OTP2 Assignment 5 - RTL BMI Calculator + SonarQube Pipeline
-**Folder:** `RTL_BMI_Solution_Instructions`  
+**Folder:** [RTL_BMI_Solution_Instructions](./RTL_BMI_Solution_Instructions)  
 **Sprint:** SEP2 / Week 5
 
 Implement a JavaFX BMI Calculator with full RTL (right-to-left) language support and run a complete SonarQube + Jenkins CI/CD pipeline on it. The project demonstrates how to toggle the UI layout direction at runtime based on the selected locale.
