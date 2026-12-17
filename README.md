@@ -14,7 +14,7 @@ Each folder is a self-contained Maven project that builds on the previous one.
 4. [Assignment 4 - Jenkins Pipeline + Docker Hub](#assignment-4---jenkins-pipeline--docker-hub)
 5. [Assignment 5 - JavaFX GUI + MariaDB Database](#assignment-5---javafx-gui--mariadb-database)
 
-**OTP2**
+**OTP2**  
 6. [OTP2 Assignment 1 - Localization Console](#otp2-assignment-1---localization-console)  
 7. [OTP2 Assignment 2 - GUI Localization](#otp2-assignment-2---gui-localization)  
 8. [OTP2 Assignment 3 - Database Localization](#otp2-assignment-3---database-localization)  
