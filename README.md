@@ -1,6 +1,6 @@
 # OTP1 & OTP2 In-Class Assignments - Maria Kuznetsova
 
-Individual in-class assignment repository for the **Software Engineering Project 1** (OTP1) and **Software Engineering Project 2** (OTP2) courses (Sprint 1–5, Fall 2026).  
+Individual in-class assignment repository for the **Software Engineering Project 1** (OTP1) and **Software Engineering Project 2** (OTP2) courses (Sprint 1–8, Fall 2026).  
 Each folder is a self-contained Maven project that builds on the previous one.
 
 ---
@@ -15,21 +15,21 @@ Each folder is a self-contained Maven project that builds on the previous one.
 5. [Assignment 5 - JavaFX GUI + MariaDB Database](#assignment-5---javafx-gui--mariadb-database)
 
 **OTP2**
-6. [OTP2 Assignment 1 - Localization Console](#otp2-assignment-1---localization-console)
-7. [OTP2 Assignment 2 - GUI Localization](#otp2-assignment-2---gui-localization)
-8. [OTP2 Assignment 3 - Database Localization](#otp2-assignment-3---database-localization)
-9. [OTP2 Assignment 4 - SonarQube Setup](#otp2-assignment-4---sonarqube-setup)
-10. [OTP2 Assignment 5 - RTL BMI Calculator + SonarQube Pipeline](#otp2-assignment-5---rtl-bmi-calculator--sonarqube-pipeline)
+6. [OTP2 Assignment 1 - Localization Console](#otp2-assignment-1---localization-console)  
+7. [OTP2 Assignment 2 - GUI Localization](#otp2-assignment-2---gui-localization)  
+8. [OTP2 Assignment 3 - Database Localization](#otp2-assignment-3---database-localization)  
+9. [OTP2 Assignment 4 - SonarQube Setup](#otp2-assignment-4---sonarqube-setup)  
+10. [OTP2 Assignment 5 - RTL BMI Calculator + SonarQube Pipeline](#otp2-assignment-5---rtl-bmi-calculator--sonarqube-pipeline)  
 
 **Reference**
-- [Technologies & Tools Used](#2-technologies--tools-used)
-- [Design Approach & Implementation Method](#3-design-approach--implementation-method)
-- [Testing & Quality Assurance](#4-testing--quality-assurance)
-- [How to Run](#5-how-to-run)
+- [Technologies & Tools Used](#2-technologies--tools-used)  
+- [Design Approach & Implementation Method](#3-design-approach--implementation-method)  
+- [Testing & Quality Assurance](#4-testing--quality-assurance)  
+- [How to Run](#5-how-to-run)  
 
 ---
 
-## 1. Assignment Description
+## 1. Assignments Description
 
 ---
 
@@ -125,9 +125,7 @@ JaCoCo report: https://users.metropolia.fi/~marikuz/OTP2/jacoco/index.html
 
 **Output:**
 
-<img src="images/otp2_1_english.png" width="49%"> <img src="images/otp2_1_japanese.png" width="49%">
-
-<img src="images/otp2_1_jacoco.png" width="49%"> <img src="images/otp2_1_jenkins.png" width="49%">
+<img src="images/otp2_1_localization_execution.png" width="49%"><img src="images/otp2_1_jacoco.png" width="49%"> 
 
 ---
 
@@ -149,9 +147,9 @@ Key deliverables:
 
 **Output:**
 
-<img src="images/otp2_2_english.png" width="32%"> <img src="images/otp2_2_japanese.png" width="32%"> <img src="images/otp2_2_arabic.png" width="32%">
-
-<img src="images/otp2_2_jacoco.png" width="49%"> <img src="images/otp2_2_jenkins.png" width="49%">
+<img src="images/otp2_2_english.png" width="49%"> <img src="images/otp2_2_japanese.png" width="49%">
+<img src="images/otp2_2_arabic.png" width="49%"> <img src="images/otp2_2_finnish.png" width="49%">
+<img src="images/otp2_2_jenkins.png" width="49%"> <img src="images/otp2_2_jenkins_jacoco.png" width="49%"> 
 
 ---
 
@@ -172,9 +170,8 @@ Key deliverables:
 
 **Output:**
 
-<img src="images/otp2_3_english.png" width="32%"> <img src="images/otp2_3_japanese.png" width="32%"> <img src="images/otp2_3_arabic.png" width="32%">
-
-<img src="images/otp2_3_jacoco.png" width="32%"> <img src="images/otp2_3_jenkins.png" width="32%"> <img src="images/otp2_3_minikube.png" width="32%">
+<img src="images/otp2_3_swedish.png" width="49%"> <img src="images/otp2_3_jenkins.png" width="49%"> 
+<img src="images/otp2_3_jacoco.png" width="49%"> <img src="images/otp2_3_minikube.png" width="49%">
 
 ---
 
@@ -194,7 +191,7 @@ Key deliverables:
 
 **Output:**
 
-<img src="images/otp2_4_sonarqube.png" width="49%"> <img src="images/otp2_4_sonarqube_ide.png" width="49%">
+<img src="images/otp2_4_sonarqube.png">
 
 ---
 
@@ -218,9 +215,9 @@ Key deliverables:
 
 **Output:**
 
-<img src="images/otp2_5_sonarqube.png" width="49%"> <img src="images/otp2_5_jenkins.png" width="49%">
-
-<img src="images/otp2_5_coverage.png" width="49%"> <img src="images/otp2_5_xlaunch.png" width="49%">
+<img src="images/otp2_5_sonarqube.png"> 
+<img src="images/otp2_5_jenkins.png">
+<img src="images/otp2_5_xlaunch.png" width="22%">
 
 ---
 
