@@ -14,18 +14,18 @@ Each folder is a self-contained Maven project that builds on the previous one.
 4. [Assignment 4 - Jenkins Pipeline + Docker Hub](#assignment-4---jenkins-pipeline--docker-hub)
 5. [Assignment 5 - JavaFX GUI + MariaDB Database](#assignment-5---javafx-gui--mariadb-database)
 
-**OTP2**  
-6. [OTP2 Assignment 1 - Localization Console](#otp2-assignment-1---localization-console)  
-7. [OTP2 Assignment 2 - GUI Localization](#otp2-assignment-2---gui-localization)  
-8. [OTP2 Assignment 3 - Database Localization](#otp2-assignment-3---database-localization)  
-9. [OTP2 Assignment 4 - SonarQube Setup](#otp2-assignment-4---sonarqube-setup)  
-10. [OTP2 Assignment 5 - RTL BMI Calculator + SonarQube Pipeline](#otp2-assignment-5---rtl-bmi-calculator--sonarqube-pipeline)  
+**OTP2**
+6. [OTP2 Assignment 1 - Localization Console](#otp2-assignment-1---localization-console)
+7. [OTP2 Assignment 2 - GUI Localization](#otp2-assignment-2---gui-localization)
+8. [OTP2 Assignment 3 - Database Localization](#otp2-assignment-3---database-localization)
+9. [OTP2 Assignment 4 - SonarQube Setup](#otp2-assignment-4---sonarqube-setup)
+10. [OTP2 Assignment 5 - RTL BMI Calculator + SonarQube Pipeline](#otp2-assignment-5---rtl-bmi-calculator--sonarqube-pipeline)
 
 **Reference**
-- [Technologies & Tools Used](#2-technologies--tools-used)  
-- [Design Approach & Implementation Method](#3-design-approach--implementation-method)  
-- [Testing & Quality Assurance](#4-testing--quality-assurance)  
-- [How to Run](#5-how-to-run)  
+- [Technologies & Tools Used](#2-technologies--tools-used)
+- [Design Approach & Implementation Method](#3-design-approach--implementation-method)
+- [Testing & Quality Assurance](#4-testing--quality-assurance)
+- [How to Run](#5-how-to-run)
 
 ---
 
