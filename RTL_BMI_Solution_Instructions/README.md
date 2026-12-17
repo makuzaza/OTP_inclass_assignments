@@ -1,9 +1,39 @@
+# OTP2 Assignment 5 - RTL BMI Calculator + SonarQube Pipeline
+
+Implement a JavaFX BMI Calculator with full RTL (right-to-left) language support and run a complete SonarQube + Jenkins CI/CD pipeline on it. The project demonstrates how to toggle the UI layout direction at runtime based on the selected locale.
+
+## Key deliverables
+
+- `BMICalculator` - BMI formula (`weight / (height/100)^2`) and category classification (Underweight / Normal / Overweight / Obese)
+- `LocalizationService` - loads `ResourceBundle` for the selected locale
+- `BMIResultService` - formats the result message in the selected language
+- `BMIController` - JavaFX controller wiring UI, localization, and RTL toggle
+- 5 UTF-8 language bundles: **English**, **French**, **Farsi** (RTL), **Urdu** (RTL), **Vietnamese**
+- RTL layout: `rootVBox.setNodeOrientation(RIGHT_TO_LEFT)` triggered automatically for `fa`, `ur`, `ar`, `he` locales via `Platform.runLater`
+- `init.sql` + `docker-compose.yml` for database setup
+- `Dockerfile` with X11 / JavaFX runtime support, tested via XMing
+- `Jenkinsfile` pipeline: Checkout -> Build -> SonarQube Analysis -> Build Docker Image -> Push to Docker Hub
+- `BMICalculatorTest` covering BMI calculation and category boundaries
+
+## How to run
+
+```bash
+# Run via Docker (requires XMing/XLaunch on Windows):
+docker build -t bmi-rtl .
+docker run --rm -e DISPLAY=host.docker.internal:0.0 bmi-rtl
+
+# Or via docker-compose (includes DB):
+docker-compose up
+```
+
+---
+
 # Quick steps — toggle JavaFX UI between LTR and RTL
 
   - Short, copy-pasteable instructions to make your JavaFX UI mirror (RTL) or stay normal (LTR).
 
 ## 1. Structure your FXML rows with HBox
-  - VBox alone won’t mirror horizontal order. Put each label+field pair into an HBox:
+  - VBox alone won't mirror horizontal order. Put each label+field pair into an HBox:
 
 ```xml
 <VBox fx:id="rootVBox" ...>
