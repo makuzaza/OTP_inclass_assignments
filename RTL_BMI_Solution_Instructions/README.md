@@ -1,6 +1,6 @@
 # OTP2 Assignment 5 - RTL BMI Calculator + SonarQube Pipeline
 
-Implement a JavaFX BMI Calculator with full RTL (right-to-left) language support and run a complete SonarQube + Jenkins CI/CD pipeline on it. The project demonstrates how to toggle the UI layout direction at runtime based on the selected locale.
+Implemented a JavaFX BMI Calculator with full RTL (right-to-left) language support and ran a complete SonarQube + Jenkins CI/CD pipeline on it. The UI layout direction toggles at runtime based on the selected locale.
 
 ## Key deliverables
 

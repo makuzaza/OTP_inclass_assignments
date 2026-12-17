@@ -1,6 +1,6 @@
 # OTP2 Assignment 4 - SonarQube Setup
 
-Install SonarQube and SonarScanner locally, connect them to IntelliJ IDEA, and run a first static code analysis on a small Maven project.
+Installed SonarQube and SonarScanner locally, connected them to IntelliJ IDEA, and ran a first static code analysis on a small Maven project.
 
 ## Key deliverables
 

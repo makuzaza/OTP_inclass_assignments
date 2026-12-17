@@ -1,6 +1,6 @@
 # OTP2 Assignment 1 - Localization Console
 
-Extend the `TemperatureConverter` console app with internationalization (i18n): the user picks a language at startup and all output is displayed in that language using Java `ResourceBundle` properties files.
+Extended the `TemperatureConverter` console app with internationalization (i18n): the user picks a language at startup and all output is displayed in that language using Java `ResourceBundle` properties files.
 
 ## Key deliverables
 

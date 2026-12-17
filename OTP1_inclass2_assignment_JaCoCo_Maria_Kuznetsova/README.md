@@ -1,6 +1,6 @@
 # OTP1 Assignment 2 - JaCoCo Code Coverage
 
-Extend Assignment 1 by integrating the JaCoCo Maven plugin and generating an HTML coverage report.
+Extended Assignment 1 by integrating the JaCoCo Maven plugin and generating an HTML coverage report.
 
 ## Key deliverables
 

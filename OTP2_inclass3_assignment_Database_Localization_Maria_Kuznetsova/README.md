@@ -1,6 +1,6 @@
 # OTP2 Assignment 3 - Database Localization
 
-Extend the GUI app so that unit names and descriptions shown in the UI are read from the **database** in the selected language rather than from `.properties` files. Static labels (buttons, titles) remain in ResourceBundle. Each language switch changes both layers simultaneously.
+Extended the GUI app so that unit names and descriptions shown in the UI are read from the **database** in the selected language rather than from `.properties` files. Static labels (buttons, titles) remain in ResourceBundle. Each language switch changes both layers simultaneously.
 
 ## Key deliverables
 

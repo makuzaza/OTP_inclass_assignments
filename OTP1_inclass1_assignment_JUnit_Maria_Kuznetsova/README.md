@@ -1,6 +1,6 @@
 # OTP1 Assignment 1 - JUnit Testing
 
-Create a `TemperatureConverter` class and verify it with JUnit 5 unit tests.
+Created a `TemperatureConverter` class and verified it with JUnit 5 unit tests.
 
 ## Key deliverables
 

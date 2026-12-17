@@ -1,6 +1,6 @@
 # OTP2 Assignment 2 - GUI Localization
 
-Convert the console Temperature Converter into a **JavaFX** application with full GUI localization. The user selects a language from a dropdown and the entire interface switches at runtime, including right-to-left layout for Arabic.
+Converted the console Temperature Converter into a **JavaFX** application with full GUI localization. The user selects a language from a dropdown and the entire interface switches at runtime, including right-to-left layout for Arabic.
 
 ## Key deliverables
 

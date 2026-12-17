@@ -1,6 +1,6 @@
 # OTP1 Assignment 5 - JavaFX GUI + MariaDB Database
 
-Convert the Temperature Converter into a JavaFX desktop application backed by a MariaDB database.
+Converted the Temperature Converter into a JavaFX desktop application backed by a MariaDB database.
 
 ## Key deliverables
 
