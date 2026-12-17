@@ -1,7 +1,6 @@
 # OTP1 & OTP2 In-Class Assignments - Maria Kuznetsova
 
-Individual in-class assignment repository for the **Software Engineering Project 1** (OTP1) and **Software Engineering Project 2** (OTP2) courses (Sprint 1–8, Fall 2026).  
-Each folder is a self-contained Maven project that builds on the previous one.
+Individual in-class assignment repository for the **Software Engineering Project 1** (OTP1) and **Software Engineering Project 2** (OTP2) courses (Sprint 1–8, Fall 2026). Built with Maven.
 
 ---
 
