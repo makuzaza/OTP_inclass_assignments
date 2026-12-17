@@ -8,11 +8,11 @@ Each folder is a self-contained Maven project that builds on the previous one.
 ## Table of Contents
 
 **OTP1**
-- [Assignment 1 - JUnit Testing](#assignment-1---junit-testing)
-- [Assignment 2 - JaCoCo Code Coverage](#assignment-2---jacoco-code-coverage)
-- [Assignment 3 - Jenkins + Kelvin Conversion](#assignment-3---jenkins--kelvin-conversion)
-- [Assignment 4 - Jenkins Pipeline + Docker Hub](#assignment-4---jenkins-pipeline--docker-hub)
-- [Assignment 5 - JavaFX GUI + MariaDB Database](#assignment-5---javafx-gui--mariadb-database)
+- [OTP1 Assignment 1 - JUnit Testing](#otp1-assignment-1---junit-testing)
+- [OTP1 Assignment 2 - JaCoCo Code Coverage](#otp1-assignment-2---jacoco-code-coverage)
+- [OTP1 Assignment 3 - Jenkins + Kelvin Conversion](#otp1-assignment-3---jenkins--kelvin-conversion)
+- [OTP1 Assignment 4 - Jenkins Pipeline + Docker Hub](#otp1-assignment-4---jenkins-pipeline--docker-hub)
+- [OTP1 Assignment 5 - JavaFX GUI + MariaDB Database](#otp1-assignment-5---javafx-gui--mariadb-database)
 
 **OTP2**
 - [OTP2 Assignment 1 - Localization Console](#otp2-assignment-1---localization-console)
@@ -35,7 +35,7 @@ Each folder is a self-contained Maven project that builds on the previous one.
 
 ### OTP1 Assignments
 
-### Assignment 1 - JUnit Testing
+### OTP1 Assignment 1 - JUnit Testing
 **Folder:** [OTP1_inclass1_assignment_JUnit_Maria_Kuznetsova](./OTP1_inclass1_assignment_JUnit_Maria_Kuznetsova)
 
 Create a `TemperatureConverter` class and verify it with JUnit 5 unit tests.
@@ -48,7 +48,7 @@ Key deliverables:
 
 ---
 
-### Assignment 2 - JaCoCo Code Coverage
+### OTP1 Assignment 2 - JaCoCo Code Coverage
 **Folder:** [OTP1_inclass2_assignment_JaCoCo_Maria_Kuznetsova](./OTP1_inclass2_assignment_JaCoCo_Maria_Kuznetsova)
 
 Extend Assignment 1 by integrating the JaCoCo Maven plugin and generating an HTML coverage report.
@@ -59,7 +59,7 @@ Key deliverables:
 
 ---
 
-### Assignment 3 - Jenkins + Kelvin Conversion
+### OTP1 Assignment 3 - Jenkins + Kelvin Conversion
 **Folder:** [OTP1_inclass3_assignment_Jenkins_Maria_Kuznetsova](./OTP1_inclass3_assignment_Jenkins_Maria_Kuznetsova)
 
 Extend Assignment 2 with a new conversion function and connect the project to Jenkins.
@@ -72,7 +72,7 @@ Key deliverables:
 
 ---
 
-### Assignment 4 - Jenkins Pipeline + Docker Hub
+### OTP1 Assignment 4 - Jenkins Pipeline + Docker Hub
 **Folder:** [OTP1_inclass4_assignment_Docker_Maria_Kuznetsova](./OTP1_inclass4_assignment_Docker_Maria_Kuznetsova)
 
 Replace the Freestyle job with a declarative Jenkins pipeline and automate Docker image delivery.
@@ -84,7 +84,7 @@ Key deliverables:
 
 ---
 
-### Assignment 5 - JavaFX GUI + MariaDB Database
+### OTP1 Assignment 5 - JavaFX GUI + MariaDB Database
 **Folder:** [OTP1_inclass5_assignment_JavaFX_DB_Maria_Kuznetsova](./OTP1_inclass5_assignment_JavaFX_DB_Maria_Kuznetsova)
 
 Convert the Temperature Converter into a JavaFX desktop application backed by a MariaDB database.

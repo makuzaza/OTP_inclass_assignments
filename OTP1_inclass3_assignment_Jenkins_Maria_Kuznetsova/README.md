@@ -1,4 +1,4 @@
-# Assignment 3 - Jenkins + Kelvin Conversion
+# OTP1 Assignment 3 - Jenkins + Kelvin Conversion
 
 Extend Assignment 2 with a new conversion function and connect the project to Jenkins.
 

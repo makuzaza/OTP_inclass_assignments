@@ -1,4 +1,4 @@
-# Assignment 4 - Jenkins Pipeline + Docker Hub
+# OTP1 Assignment 4 - Jenkins Pipeline + Docker Hub
 
 Replace the Freestyle job with a declarative Jenkins pipeline and automate Docker image delivery.
 
