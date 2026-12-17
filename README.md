@@ -8,18 +8,18 @@ Each folder is a self-contained Maven project that builds on the previous one.
 ## Table of Contents
 
 **OTP1**
-1. [Assignment 1 - JUnit Testing](#assignment-1---junit-testing)
-2. [Assignment 2 - JaCoCo Code Coverage](#assignment-2---jacoco-code-coverage)
-3. [Assignment 3 - Jenkins + Kelvin Conversion](#assignment-3---jenkins--kelvin-conversion)
-4. [Assignment 4 - Jenkins Pipeline + Docker Hub](#assignment-4---jenkins-pipeline--docker-hub)
-5. [Assignment 5 - JavaFX GUI + MariaDB Database](#assignment-5---javafx-gui--mariadb-database)
+- [Assignment 1 - JUnit Testing](#assignment-1---junit-testing)
+- [Assignment 2 - JaCoCo Code Coverage](#assignment-2---jacoco-code-coverage)
+- [Assignment 3 - Jenkins + Kelvin Conversion](#assignment-3---jenkins--kelvin-conversion)
+- [Assignment 4 - Jenkins Pipeline + Docker Hub](#assignment-4---jenkins-pipeline--docker-hub)
+- [Assignment 5 - JavaFX GUI + MariaDB Database](#assignment-5---javafx-gui--mariadb-database)
 
 **OTP2**
-6. [OTP2 Assignment 1 - Localization Console](#otp2-assignment-1---localization-console)
-7. [OTP2 Assignment 2 - GUI Localization](#otp2-assignment-2---gui-localization)
-8. [OTP2 Assignment 3 - Database Localization](#otp2-assignment-3---database-localization)
-9. [OTP2 Assignment 4 - SonarQube Setup](#otp2-assignment-4---sonarqube-setup)
-10. [OTP2 Assignment 5 - RTL BMI Calculator + SonarQube Pipeline](#otp2-assignment-5---rtl-bmi-calculator--sonarqube-pipeline)
+- [OTP2 Assignment 1 - Localization Console](#otp2-assignment-1---localization-console)
+- [OTP2 Assignment 2 - GUI Localization](#otp2-assignment-2---gui-localization)
+- [OTP2 Assignment 3 - Database Localization](#otp2-assignment-3---database-localization)
+- [OTP2 Assignment 4 - SonarQube Setup](#otp2-assignment-4---sonarqube-setup)
+- [OTP2 Assignment 5 - RTL BMI Calculator + SonarQube Pipeline](#otp2-assignment-5---rtl-bmi-calculator--sonarqube-pipeline)
 
 **Reference**
 - [Technologies & Tools Used](#2-technologies--tools-used)
